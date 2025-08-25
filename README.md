@@ -1,1 +1,10 @@
-# esta1
+# proyecto de inico de respositorio en Githb
+
+## primer ejercicio
+
+ $y= m * c^2$
+
+$media= \sum_{i=1}^n(x_i) $
+
+$y =  \frac{A*B}{C}$
+
